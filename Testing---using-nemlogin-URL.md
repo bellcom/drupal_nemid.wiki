@@ -4,5 +4,5 @@ their NemID:
 or corporate account NemID / code file: 
 ![](https://github.com/bellcom/drupal_nemid_login/blob/master/images/image011.png)
 After the login is successful the webform would prefill the NemID fields with person OR company information (depending on the field type):
-![](https://github.com/bellcom/drupal_nemid_login/blob/master/images/image013.png)
+![](https://github.com/bellcom/drupal_nemid_login/blob/master/images/image013.jpg)
 Clicking on “Logout af nemid” will delete the simplesaml session.
